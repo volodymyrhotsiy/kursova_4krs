@@ -1,0 +1,94 @@
+.admin-panel {
+  padding: 40px 0;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #ddd;
+}
+
+.admin-tabs button {
+  padding: 15px 30px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s;
+}
+
+.admin-tabs button:hover {
+  background: #f0f0f0;
+}
+
+.admin-tabs button.active {
+  border-bottom-color: #667eea;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.reports-section {
+  display: grid;
+  gap: 20px;
+}
+
+.report-card {
+  padding: 30px;
+}
+
+.report-card h2 {
+  margin-bottom: 20px;
+  color: #667eea;
+}
+
+.occupancy-by-category,
+.revenue-by-category,
+.revenue-by-month {
+  margin-top: 15px;
+}
+
+.category-stats {
+  padding: 10px;
+  background: #f9f9f9;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+.top-customers {
+  margin-top: 15px;
+}
+
+.customer-item {
+  padding: 10px;
+  background: #f9f9f9;
+  margin: 5px 0;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vip-badge {
+  background: #ffd700;
+  color: #000;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.bookings-list,
+.rooms-list,
+.services-list {
+  display: grid;
+  gap: 20px;
+}
+
+.booking-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
